@@ -324,7 +324,7 @@ def generate_svg(nodes, edges):
     ]
     for c_idx, h_text in enumerate(headers):
         svg.append(
-            f'  <text x="{col_x[c_idx] + 4}" y="62" fill="#2B7BFF" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">{h_text}</text>'
+            f'  <text x="{col_x[c_idx] + 4}" y="62" fill="#2B7BFF" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">{h_text.replace("&", "&amp;")}</text>'
         )
 
     for u, v in edges:

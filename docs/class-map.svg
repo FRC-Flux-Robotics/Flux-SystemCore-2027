@@ -8,10 +8,10 @@
   <text x="24" y="30" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">FLUX 10413 — Flux-SystemCore-2027 Live Class &amp; Dependency Map</text>
   <text x="580" y="30" fill="#DEDEDE" font-family="system-ui, -apple-system, sans-serif" font-size="12">🔵 Pelham Royal (frc.robot.*)   ⬛ Dark Slate (frc.lib.*)   🟢 FluxFig JAR</text>
   <line x1="20" y1="42" x2="1020" y2="42" stroke="#254BA0" stroke-width="1.5"/>
-  <text x="28" y="62" fill="#2B7BFF" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">1. ROBOT & CONTAINER (frc.robot.*)</text>
-  <text x="284" y="62" fill="#2B7BFF" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">2. SUBSYSTEMS, VISION & SAFETY</text>
-  <text x="540" y="62" fill="#2B7BFF" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">3. HARDWARE & SIM IO (*IO)</text>
-  <text x="796" y="62" fill="#2B7BFF" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">4. CONFIG, CAN & LOG UTILS</text>
+  <text x="28" y="62" fill="#2B7BFF" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">1. ROBOT &amp; CONTAINER (frc.robot.*)</text>
+  <text x="284" y="62" fill="#2B7BFF" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">2. SUBSYSTEMS, VISION &amp; SAFETY</text>
+  <text x="540" y="62" fill="#2B7BFF" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">3. HARDWARE &amp; SIM IO (*IO)</text>
+  <text x="796" y="62" fill="#2B7BFF" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">4. CONFIG, CAN &amp; LOG UTILS</text>
   <path d="M 136.0 1000 L 136.0 854" fill="none" stroke="#2B7BFF" stroke-width="1.6" stroke-opacity="0.55" marker-end="url(#arrow)"/>
   <path d="M 136.0 1000 L 136.0 788" fill="none" stroke="#2B7BFF" stroke-width="1.6" stroke-opacity="0.55" marker-end="url(#arrow)"/>
   <path d="M 136.0 1000 L 136.0 986" fill="none" stroke="#2B7BFF" stroke-width="1.6" stroke-opacity="0.55" marker-end="url(#arrow)"/>
