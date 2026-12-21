@@ -1,5 +1,10 @@
 # FLUX 10413 — Student Changelog (`STUDENT-CHANGELOG.md`)
 
+## 2026-12-21 — `SC-12` Fix: 20 ms (`50 Hz`) SystemCore Loop Alignment
+* **🔧 What Changed:** Set `loopPeriodMs` from `5` to `20` for `COMP_2027` and `PRACTICE_2027` in `src/main/deploy/configs/parameters.csv` and pinned both profiles in `Tier2DeterministicSolversTest`.
+* **🎮 How It Affects Sim/Robot:** Aligns the `50 Hz` main loop with `ModuleIOSim` and `MechanismIOSim` (`20 ms` steps) so simulated drive distance matches commanded speed times time instead of moving `4x` too far (`200 Hz` waits until 5 real SystemCore runs prove `p99 < 4.0 ms`).
+* **🎯 What to Try Next:** Run `./gradlew test` and `./gradlew renderAuto` to confirm simulated paths match real speeds.
+
 ## 2026-11-18 — `v2027.1.1` SystemCore Day-1 Hardening & Control-Law Sync
 * **🔧 What Changed:**
   * **WPILib 2027 Alpha-8 & AdvantageKit v27 Parity (`BackTo2026Translator.java`):** Fixed 19 API translation rules across `org.wpilib.fields.Fields`/`Field`, `org.wpilib.driverstation.*`, `RobotState`/`MatchState`/`DriverStationErrors`, `CommandGamepad`, `SwerveModuleVelocity`/`Velocities`, `CANPort.CAN_S*`, `LoggedNetworkChooser.add(...)`, `Timer.getTimestamp()`, and `Rotation2d.kZero`/`kPi`, guarded by strict `Preferences` hygiene checks.

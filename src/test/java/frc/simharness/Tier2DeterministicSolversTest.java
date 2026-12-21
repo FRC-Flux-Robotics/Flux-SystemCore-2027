@@ -96,11 +96,16 @@ public class Tier2DeterministicSolversTest {
     FluxFig fig = new FluxFig(Paths.get("src/main/deploy/configs"));
     assertEquals(8, fig.getConfigSha256().length());
 
-    // Scenario 1: COMP_2027 on SystemCore
+    // Scenario 1: COMP_2027 & PRACTICE_2027 on SystemCore (50 Hz / 20 ms until M6.1 proves 200 Hz)
     fig.setActiveProfile("COMP_2027");
     assertEquals("SYSTEMCORE_2027", fig.getString("controllerProfile"));
     assertEquals("can_s0", fig.getString("swerveCanBus"));
-    assertEquals(5, fig.getInt("loopPeriodMs"));
+    assertEquals(20, fig.getInt("loopPeriodMs"));
+
+    fig.setActiveProfile("PRACTICE_2027");
+    assertEquals("SYSTEMCORE_2027", fig.getString("controllerProfile"));
+    assertEquals("can_s0", fig.getString("swerveCanBus"));
+    assertEquals(20, fig.getInt("loopPeriodMs"));
 
     // Scenario 2: 1-Cell Fallback to roboRIO 2.0 on COMP_2027
     fig.setActiveProfile("COMP_2027:roborio_fallback");
